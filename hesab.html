@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hesab🎄</title>
+    <style>
+     body{
+        background-image:url(cozy-coffee-shop-stockcake.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+        margin: 0;
+        padding: 0;
+        min-height: 100vh;
+        height: auto;
+        background-attachment: fixed;
+        background-position: center;
+        position: relative;
+        inset: 0;
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        position: relative;
+        z-index: 1;
+        text-align: center;
+        padding-top: 10px;
+        color: white;
+        font-family: Arial, sans-serif;
+    }
+    .container {
+        background: white;
+        width: 350px;
+        padding: 25px;
+        display: flex;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        align-items: center;
+        justify-content: center;
+
+    }
+    h2 {
+        text-align: center;
+        color: rgb(130, 74, 58);
+        margin-bottom: 20px;
+    }
+    form label {
+        font-size: 14px;
+        margin-top: 10px;
+        display: block;
+    }
+    form input {
+        width: 200px;
+        padding: 10px;
+        margin-top: 5px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+    }
+    button {
+        width: 100%;
+        padding: 12px;
+        background: #824c46;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        font-size: 16px;
+        margin-top: 15px;
+        cursor: pointer;
+    }
+    </style>
+</head>
+<body>
+ <div class="container" style="margin-top: 100px; margin-left: 400px;width: 500px; height: 300px;">       
+<h2 style="flex-direction: column;">Qeydiyyat Formu</h2>
+     <form action="qeydiyyat" method="post">
+            <label>Ad Soyad</label>
+            <input type="text" placeholder="Adınızı və soyadınızı daxil edin" required>
+
+            <label>Email</label>
+            <input type="email" placeholder="Email daxil edin" required>
+
+            <label>Şifrə</label>
+            <input type="password" placeholder="Şifrənizi daxil edin" required>
+
+            <label>Şifrə Təsdiqi</label>
+            <input type="password" placeholder="Şifrəni təkrar daxil edin" required>
+            <button type="submit">Qeydiyyatdan keç</button>
+        </form>
+    </div>
+    <a href="vei.html" style="text-decoration: none; color: #824c46; border-radius: 3px; width: 50px;"><button type="submit">EV</button></a>
+</body>
+</html>
